@@ -16,11 +16,13 @@
 <p>The following is stored on this phone only. Except as described in section 2, it is not sent to us or to anyone else.</p>
 <ul>
 <li>Your meals and their photos, water and exercise</li>
-<li>Your height, weight, age and sex, your goals, the week's plan, the menu and its shopping list</li>
-<li>Your talk with the fox, Kon (it goes after about three hours), and the short notes for the week that the AI makes from it (they go at the end of that week, and you can remove them at any time)</li>
-<li>Flowers and the apple tree, and the app's settings</li>
+<li>Your height, weight, age and sex, your goals, the week's plan</li>
+<li>One line on what each talk with Kon was about, written by the AI, your talk in “Talk with Kon” and Kon's summaries in it (the lines are kept until you remove them, one by one; the talk and the summaries are kept until you press “Delete this talk”, the newest 80 of them, and the talk does not go into the file for moving to a new phone; worries about body or mind are kept by their theme only)</li>
+<li>What you write yourself under “What Kon remembers” (from version 1.0.1; nothing is taken from your talks or records)</li>
+<li>Flowers and the apple tree, your days and memories with Kon, and the app's settings</li>
 </ul>
-<p>Steps and workouts are read from your phone's health records (Health on iPhone, Health Connect on Android) only to show them. The app does not store them.</p>
+<p>Steps and workouts are read from your phone's health records (Health on iPhone, Health Connect on Android) only to show them. The app does not store them. Weights read from the same place are kept on your phone as part of your diary, for days that have none, and are treated as any other weight you entered.</p>
+<p>If you turn on "Keep photos in your phone’s gallery too" in Settings, meal photos taken with FoxBloom's camera are also put among your phone's own photos. There they follow your phone's photo settings, such as saving to a cloud. A photo you share from the album, a memory card you share, and the file for moving to a new phone (which also holds the lines on your talks, Kon's summary and what Kon remembers), go only to whom you choose. They do not reach us.</p>
 <p>If you use an iPhone backup or copy your phone to a new one, the app's records may be part of it, as part of the whole phone. We cannot see that.</p>
 
 <h2>2. What is sent out</h2>
@@ -30,28 +32,31 @@
 <tr><td>Photos of meals, and what you wrote</td><td>When you use an AI estimate</td><td>Through FoxBloom's server to Anthropic's AI</td></tr>
 <tr><td>What you tell about your week</td><td>When you use "Tell about the week" in Plan</td><td>Same</td></tr>
 <tr><td>The name and amount of a dish (no photo)</td><td>When you use "Look it up on the web" in the album</td><td>Same (the AI searches the web)</td></tr>
-<tr><td>What you say to Kon, with what is in your diary (listed below)</td><td>When you talk with Kon</td><td>Same</td></tr>
+<tr><td>What you say to Kon, the lines on what your talks were about, and what is in your diary (listed below)</td><td>In “Talk with Kon”: each time you say something to Kon, and when you ask Kon to sum up your records</td><td>Same</td></tr>
 <tr><td>A recording (up to 60 seconds each)</td><td>When you enter something by voice</td><td>Through FoxBloom's server to OpenAI, to be turned into text</td></tr>
 <tr><td>A barcode number</td><td>When you scan a product for the first time</td><td>Open Food Facts (directly from your phone; it also sees your IP address)</td></tr>
 <tr><td>A nameless number, and proof that the app is genuine</td><td>Each time an AI feature or a purchase check is used</td><td>Google (Firebase, servers in Tokyo)</td></tr>
 <tr><td>The purchase record signed by the App Store</td><td>When you buy or restore Premium, and when the app starts</td><td>FoxBloom's server</td></tr>
+<tr><td>The purchase token of Google Play (if you bought it on Android)</td><td>Same</td><td>FoxBloom's server, which asks Google whether it is genuine and until when it runs</td></tr>
 </table>
-<p>When you talk with Kon, the following from your diary is sent, so that Kon can answer with your records in mind:</p>
+<p>In “Talk with Kon”, the following from your diary is sent, so that Kon can answer with your records in mind:</p>
 <ul>
 <li>Your height, age and sex, your weights (the latest and the nine before), the direction of your goal and your daily guides</li>
 <li>Today's meals (names, calories, totals of nutrients), water, and exercise you entered</li>
 <li>For the 14 days before: each day's meals (how many, calories, names of dishes), exercise and water. Before that: per seven days, how many days were logged and the average calories</li>
-<li>The week's plan, the notes Kon made for the week, and the figures of "This week and the outlook"</li>
+<li>The week's plan, the lines on your talks of the last two weeks, and the figures of "This week and the outlook"</li>
+<li>In “Talk with Kon”, also: the day of your first record and how many days were logged, your first weight and your weight now, and by month (the last six) the averages of your weight, calories a day and balance of nutrients, and the total of the exercise you entered</li>
 <li>Only if you let the app read your health records: steps and workouts of today and the 14 days before</li>
 </ul>
-<p>Photos and the comments on meals are not sent in a talk with Kon. If you have chosen not to see calories, the calorie figures are not sent either.</p>
-<p>Steps and workouts read from your health records are sent nowhere except when you talk with Kon. They are not used for advertising and are not given to other companies for their own use.</p>
+<p>Photos and the comments on meals are not sent in “Talk with Kon”. If you have chosen not to see calories, the calorie figures are not sent either.</p>
+<p>Steps and workouts read from your health records are sent nowhere except when you use “Talk with Kon”. They are not used for advertising and are not given to other companies for their own use.</p>
 <p>We do not collect your name, e-mail address or phone number.</p>
 
 <h2>3. What FoxBloom's server keeps</h2>
 <ul>
-<li>A nameless number, and how often AI was used that day (to count the daily uses)</li>
-<li>If you buy Premium: the purchase's number, the product, the end date, and that nameless number (no card details and no Apple ID reach FoxBloom)</li>
+<li>A nameless number, and how often AI was used that day (to count the daily uses; removed by itself about 60 days after the last use)</li>
+<li>If you buy Premium: the purchase's number, the product, the end date, and that nameless number (no card details, Apple ID or Google Account reach FoxBloom)</li>
+<li>On Android, if you enter a code made for the store's review: when it was entered and until when it gives Premium (only those who were given the code use it)</li>
 </ul>
 <p>FoxBloom's server does not keep the photos, the text, the recordings or the talks, and does not write them to its logs.</p>
 
@@ -63,8 +68,9 @@
 
 <h2>6. Stopping and deleting</h2>
 <ul>
-<li>Turn off "Use AI estimates" or "FoxChat" in Settings and nothing more is sent. Turning off FoxChat also removes the talk and the notes kept on the phone.</li>
-<li>"Erase all records" in Settings removes the records and photos on the phone. So does deleting the app.</li>
+<li>Turn off "Use AI estimates" or "Talk with Kon" in Settings and nothing more is sent. Turning off "Talk with Kon" also removes the talk, the lines on your talks and the look back kept on the phone. ("Talk with Kon" is named "FoxChat" in 1.0.0.)</li>
+<li>What Kon remembers is kept on your phone and is not sent to the AI. It can be removed on its page, one by one or all at once.</li>
+<li>"Erase all records" in Settings removes the records and photos in the app. So does deleting the app. Photos put among your phone's own photos, and those you shared with other apps, stay: delete them there.</li>
 <li>The counts and the purchase record on the server belong to a number that is not tied to your name. If you want them deleted, please write to the contact on the <a href="en.html#contact">support page</a>.</li>
 </ul>
 
@@ -78,9 +84,9 @@
 <p>When this policy changes, this page and the notes in the app are rewritten.</p>
 
 <h2>10. Contact</h2>
-<p>For questions, or to have information deleted, please write to the contact on the <a href="en.html#contact">support page</a>. If an answer of Kon's troubles you, you can report it with the flag button in the talk.</p>
+<p>For questions, or to have information deleted, please write to the contact on the <a href="en.html#contact">support page</a>. If an answer of Kon's troubles you, you can report it with "Report an answer" under "Your data" in Settings.</p>
 
-<p class="date">Effective 24 December 2026</p>
+<p class="date">Effective 24 December 2026. Changed 29 December 2026</p>
 </main>
 </body>
 </html>
